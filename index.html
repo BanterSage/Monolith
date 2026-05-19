@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monolith RP — Job Directory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&family=Exo+2:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div>
+      <div class="logo">MONOLITH <span>RP</span> — JOB DIRECTORY</div>
+      <div class="logo-sub">MONOFORD CITY &nbsp;/&nbsp; PINE COUNTY &nbsp;·&nbsp; GARRY'S MOD</div>
+    </div>
+</header>
+
+<div class="controls">
+  <div class="controls-inner">
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="search" placeholder="Search jobs, categories, descriptions…" autocomplete="off">
+    </div>
+    <div class="filter-btns">
+      <button class="filter-btn active" data-cat="All">ALL</button>
+      <button class="filter-btn" data-cat="Government">GOV</button>
+      <button class="filter-btn" data-cat="EMS">EMS</button>
+      <button class="filter-btn" data-cat="Fire">FIRE</button>
+      <button class="filter-btn" data-cat="Civil">CIVIL</button>
+      <button class="filter-btn" data-cat="Security">SECURITY</button>
+      <button class="filter-btn" data-cat="Transport">TRANSPORT</button>
+    </div>
+  </div>
+</div>
+
+<div class="stats-bar" id="statsBar">
+  <div class="stat"><div class="stat-num" id="totalCount">0</div><div class="stat-label">Total Jobs</div></div>
+  <div class="stat"><div class="stat-num">1</div><div class="stat-label">Min Lvl Start</div></div>
+  <div class="stat"><div class="stat-num">50</div><div class="stat-label">Max Emp Lvl</div></div>
+  <div class="stat"><div class="stat-num" style="color:var(--gold)">$2,950</div><div class="stat-label">Top Salary</div></div>
+</div>
+
+<main id="main"></main>
+<div id="no-results">
+  <div class="nr-icon">🔎</div>
+  <h3>No Jobs Found</h3>
+  <p>Try adjusting your search or filter.</p>
+</div>
+
+<footer>
+  Data sourced from <a href="https://monolithservers.com/forums/discussions/roleplay-and-job-guides.115/" target="_blank">monolithservers.com/forums</a> official guides &nbsp;·&nbsp; Monolith Resurgence v2.9.1 &nbsp;·&nbsp; Last updated 2025
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
